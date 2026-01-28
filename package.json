@@ -3,6 +3,9 @@
   "version": "5.0.1",
   "main": "index.html",
   "repository": {},
+  "scripts": {
+    "dev": "echo 'test'"
+  },
   "dependencies": {
     "http-server": "^14.1.1"
   }
